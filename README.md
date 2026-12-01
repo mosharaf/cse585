@@ -143,7 +143,7 @@ We will read recent papers from top venues to understand trends in scalable GenA
 |  | [RobustRL: Role-Based Fault Tolerance System for RL Post-Training](https://www.usenix.org/conference/osdi26/presentation/chen-zhenqian) |  |  |  |
 |  | [LUMEN: Coordinated Failure Recovery for Distributed LLM Serving](https://arxiv.org/abs/2606.17787) |  |  |  |
 | **Nov 25** | **Thanksgiving** |   |   |   |
-| **Nov 30** | **Operations: Power and Energy** | [Max, Lars, Jagger, Srinitish](/Slides/113026-mhtang-wlars-pachecoj-sridurai.pdf) | Gautham, Mythri, Alanna, Alexander | Jonathan, Alex, Audrey |
+| **Nov 30** | **Operations: Power and Energy** | [Max, Lars, Jagger, Srinitish](/Slides/113026-mhtang-wlars-pachecoj-sridurai.pdf) | [Gautham, Mythri, Alanna, Alexander](/Summaries/113026-gasantho-mythris-alannaq-alexdev.pdf) | Jonathan, Alex, Audrey |
 |   | [KAIROS: Stateful, Context-Aware, Power-Efficient Agentic Inference Serving](https://arxiv.org/abs/2604.16682) (Required) |   |   |   |
 |  | [Provisioning to Runtime Optimization of a 100 MW-Scale AI Cluster](https://arxiv.org/abs/2605.24461) (Required) |  |  |  |
 |   | [Where Do the Joules Go? Diagnosing Inference Energy Consumption](https://arxiv.org/abs/2601.22076) |   |   |   |

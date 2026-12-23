@@ -153,7 +153,7 @@ We will read recent papers from top venues to understand trends in scalable GenA
 |   | [We Need a New Ethics for a World of AI Agents](https://arxiv.org/abs/2509.10289) (Required) |   |   |   |
 |   | [ECO: An AI-Driven Code Efficiency Optimizer for Warehouse Scale Computers](https://www.usenix.org/conference/osdi26/presentation/lin-hannah) |   |   |   |
 | **Dec 7** | **Final Poster Presentations<br>(10 AM - 12 PM, Tishman hall)** |   |   |   |
-|   | [Creating an Effective Poster](https://designcenter.uiowa.edu/creating-effective-posters) (Required) |   |   |   |
+|   | [Creating an Effective Poster](https://docs.google.com/document/d/1gkUWgYMQ37kJ-Bu4wmcEi7x30ZEnmRw99ZMSUhZcQtI/preview?tab=t.0#heading=h.ij8d9n5a7q2o) (Required) |   |   |   |
 | **Dec 9** | **No Lecture: Work on Reports** |   |   |   |
 |   | [How to Write a Great Research Paper](https://www.microsoft.com/en-us/research/academic-program/write-great-research-paper/) (Required) |   |   |   |
 
